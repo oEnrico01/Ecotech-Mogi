@@ -1,0 +1,182 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  color:#333;
+  background-image: url(Imagens/aero3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+header{
+  background: linear-gradient(
+    135deg,
+    #7ef87e,#03a00b
+  );
+  color:white;
+  padding:25px;
+  text-align:center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-style: italic;
+}
+
+nav{
+  margin-top:15px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:bold;
+}
+
+.banner{
+  height:250px;
+background: linear-gradient(
+  135deg,
+  #43cea2,
+  #185a9d
+  );
+
+  
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  text-align:center;
+  color:white;
+}
+
+.banner-text h2{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.container{
+  padding:40px 10%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: medium;
+  color: black;
+}
+
+.container h2{
+  margin-bottom:25px;
+  color:#000000;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.3);
+  box-shadow:0 8px 32px rgba(31,38,135,0.2);
+  border-radius:20px;
+  padding:25px;
+  transition:0.3s;
+  cursor:pointer;
+color: rgb(0, 0, 0);
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card:hover{
+  transform:translateY(-8px) scale(1.02);
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.15);
+}
+
+.dark{
+  background:#e8f5e9;
+}
+
+ul li{
+  margin:15px 0;
+  font-size:18px;
+  color: black;
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:8px;
+  background:#1b5e20;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
+
+button:hover{
+  background:#2e7d32;
+}
+
+#resultado{
+  margin-top:20px;
+  font-weight:bold;
+  font-size:18px;
+}
+
+footer{
+  background:#1b5e20;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+#ecopontos{
+  background:#e8f5e9;
+}
+
+#ecopontos h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:#1b5e20;
+  font-size:32px;
+}
+
+#ecopontos .cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:25px;
+  justify-content:center;
+}
+
+#ecopontos .card{
+  background:white;
+  width:260px;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+
+  transition:0.3s;
+}
+
+#ecopontos .card:hover{
+  transform:translateY(-8px);
+}
+
+#ecopontos .card h3{
+  color:#2e7d32;
+  margin-bottom:15px;
+  font-size:20px;
+}
+
+#ecopontos .card p{
+  color:#555;
+  line-height:1.5;
+}
